@@ -1,0 +1,53 @@
+package io.github.fishing_away;
+
+import com.badlogic.gdx.math.Interpolation;
+
+public final class GameConstants {
+    public static final int VIRTUAL_WIDTH = 1920;
+    public static final int VIRTUAL_HEIGHT = 1080;
+    public static final float WORLD_TOP = VIRTUAL_HEIGHT;
+    public static final float WORLD_BOTTOM = -VIRTUAL_HEIGHT * 8f;
+    public static final float NO_SPAWN_TOP = 160f;
+    public static final float NO_SPAWN_BOTTOM = 160f;
+    public static final float MAX_SPAWN_X_OFFSET = 420f;
+    public static final float DESPAWN_MARGIN_FACTOR = 0.6f;
+    public static final float SPAWN_AHEAD = VIRTUAL_HEIGHT * 1.1f;
+    public static final float SPAWN_INTERVAL = 1.0f;
+    public static final int MAX_FISH = 45;
+    public static final int MIN_FISH = 10;
+    public static final float HOOK_SCALE = 6f;
+    public static final float MOVE_SPEED = 500f;
+    public static final int MAX_ATTACHED_FISH = 10;
+    public static final Interpolation INTERP_CAMERA = Interpolation.pow2Out;
+    public static final float PULL_PARTICLE_MIN_LIFE = 0.45f;
+    public static final float PULL_PARTICLE_MAX_LIFE = 0.9f;
+    public static final float PULL_PARTICLE_MIN_SIZE = 6f;
+    public static final float PULL_PARTICLE_MAX_SIZE = 18f;
+    public static final int BUBBLE_FRAME_W = 16;
+    public static final int BUBBLE_FRAME_H = 16;
+    public static final float BUBBLE_SPAWN_RATE = 10f;
+    public static final int MAX_BUBBLES = 150;
+    public static final float BUBBLE_MIN_SPEED = 30f;
+    public static final float BUBBLE_MAX_SPEED = 90f;
+    public static final float BUBBLE_LIFETIME = 4.0f;
+    public static final float BUBBLE_MIN_SIZE = 6f;
+    public static final float BUBBLE_MAX_SIZE = 25f;
+    public static final float BUBBLE_FADE_IN = 0.35f;
+    public static final float BUBBLE_FADE_OUT = 0.8f;
+    public static final float BUBBLE_AMBIENT_FACTOR = 0.45f;
+    public static final int BUBBLE_PREPOPULATE = 7;
+    public static final float WATER_SCALE = 4f;
+    public static final float WATER_ALPHA = 0.60f;
+    public static final float FOG_MIN_ALPHA = 0.0f;
+    public static final float FOG_MAX_ALPHA = 0.40f;
+    public static final float FOG_DEPTH_CLAMP = VIRTUAL_HEIGHT * 3.0f;
+    public static final int FOG_SLICES = 50;
+    public static final float FOG_CURVE_EXP = 6.0f;
+    public static final float REEL_BTN_PADDING = 28f;
+    public static final float REEL_BTN_SIZE = 115f;
+    public static final float DEPTH_METER_TARGET_WIDTH = 75f;
+    public static final float DEPTH_METER_MAX_HEIGHT = VIRTUAL_HEIGHT * 0.90f;
+    public static final float BAIT_UI_PADDING = 28f;
+    public static final float BAIT_ICON_SIZE = 50f;
+    public static final float AMOUNT_SPACING = 5f;
+}
