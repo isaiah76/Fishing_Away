@@ -225,25 +225,21 @@ public class SurfaceRenderer {
         if (timer >= duration) return;
 
         float progress = timer / duration;
-        float offset = 120f * progress; // Moves up 120px over lifetime
+        float offset = 120f * progress;
 
-        // Alpha fades out using squared easing
         float alpha = 1f - (progress * progress);
         alpha = MathUtils.clamp(alpha, 0f, 1f);
 
-        // Use a gold-like color
         uiFont.setColor(1f, 0.85f, 0.2f, alpha);
 
         String text = "+" + amount;
         layout.setText(uiFont, text);
 
-        // Center text on startPos X
         float drawX = startPos.x - layout.width / 2f;
         float drawY = startPos.y + offset;
 
         uiFont.draw(batch, text, drawX, drawY);
 
-        // Reset color to white for other draw calls
         uiFont.setColor(Color.WHITE);
     }
 
@@ -266,7 +262,6 @@ public class SurfaceRenderer {
         float drawW = texW * scale;
         float drawH = texH * scale;
 
-        // Draw centered on camera position to create a background that follows the view
         float drawX = cam.position.x - drawW * 0.5f;
         float drawY = cam.position.y - drawH * 0.5f - (verticalNudge * vpH);
 

@@ -16,7 +16,7 @@ public class Biome {
     public final float bgR, bgG, bgB;
     public final String musicPath;
     public final String surfaceMusicPath;
-    public final String creatureSoundPath; // New field for sound
+    public final String creatureSoundPath;
 
     private Biome(String name, String fishFolder, String waterFile, String waterTopFile, String sandFile, String depthMeterFile,
                   String surfaceBgFile, String creatureFile, float creatureScale,
